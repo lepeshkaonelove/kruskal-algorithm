@@ -1,0 +1,2 @@
+# kruskal-algorithm
+алгоритм Крускала
